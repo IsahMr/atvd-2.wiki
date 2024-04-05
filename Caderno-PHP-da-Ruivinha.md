@@ -1,4 +1,3 @@
-Caderno PHP e banco de dados do João
 Tutorial 1: Ola mundo php
 tópicos:
 
